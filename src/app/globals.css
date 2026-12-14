@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root{--ink:20 33 61;--paper:246 247 249;--card:255 255 255;--line:223 227 234;--lagoon:14 124 134;--signal:232 93 117}
+.dark{--ink:233 237 245;--paper:12 17 29;--card:20 28 46;--line:37 48 72;--lagoon:67 190 201;--signal:255 122 144}
+body{@apply bg-paper text-ink font-sans antialiased}
+.btn{@apply inline-flex items-center justify-center rounded-lg bg-lagoon px-4 py-2 text-sm font-semibold text-white transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lagoon disabled:opacity-50}
+.input{@apply w-full rounded-lg border border-line bg-card px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-lagoon}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
