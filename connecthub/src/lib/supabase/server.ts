@@ -7,3 +7,4 @@ export function supabaseServer() {
       setAll: (list) => { try { list.forEach(({ name, value, options }) => store.set(name, value, options)); } catch {} } },
   });
 }
+// ConnectHub build test
